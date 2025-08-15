@@ -4,7 +4,8 @@
   "publisher":"AbhishekChaurasia",
   "repository": {"type": "git","url": "https://github.com/abhishek-3078/cp-snippets.git"},
   "description": "",
-  "version": "0.0.2",
+  "icon":"logo.png",
+  "version": "0.0.3",
   "engines": {
     "vscode": "^1.70.0"
   },
