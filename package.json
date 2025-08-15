@@ -1,0 +1,27 @@
+{
+  "name": "cp-template",
+  "displayName": "CP Snippets for C++/Java",
+  "publisher":"AbhishekChaurasia",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.101.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "cpp",
+        "path": "./snippets/cpp.json"
+      },
+      {
+        "language": "java",
+        "path": "./snippets/java.json"
+      }
+    ]
+  }
+  
+  
+}

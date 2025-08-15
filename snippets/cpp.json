@@ -1,0 +1,175 @@
+{
+  
+  "CP Contest template": {
+		"prefix": "contest",
+		"body": [
+		  "#include<bits/stdc++.h>",
+		  "using namespace std;",
+		  "",
+		  "#define int long long int",
+		  "#define rep(a, b, c) for (int(a) = (b); (a) < (c); ++(a))",
+		  "#define all(a) a.begin(),a.end()",
+		  "typedef vector<int> vi;",
+		  "typedef vector<vector<int>> vvi;",
+		  "typedef pair<int,int> pii ;",
+		  "template<class T> void out(T a){cout<<a<<\"\\n\";}",
+		  "template<class T>void out(vector<T> &ar){for(auto &i:ar) cout<<i<<\" \";cout<<\"\\n\";}",
+		  "#define MOD 1000000007",
+		  "",
+		  "void solve(){",
+		  "    int n,m,k,a,b,c,x,y,z;",
+		  "    cin>>n;",
+		  "    vector<int>v(n);",
+		  "    for(int i=0;i<n;i++){",
+		  "        cin>>v[i];",
+		  "    }",
+		  "    $0",
+		  "    ",
+		  "}",
+		  "",
+		  "int32_t main(){",
+		  "    ios_base::sync_with_stdio(false);",
+		  "    cin.tie(0);   ",
+		  "    cout.tie(0); ",
+		  "    int t;",
+		  "    cin>>t;",
+		  "    while(t--){",
+		  "        solve();",
+		  "    }",
+		  "}"
+		],
+		"description": "codechef"
+	  }
+	,
+    "DSU": {
+  "prefix": "dsu",
+  "body": [
+    "struct DSU {",
+    "    vector<int> parent, rank;",
+    "    DSU(int n) {",
+    "        parent.resize(n);",
+    "        rank.resize(n, 0);",
+    "        for (int i = 0; i < n; i++) parent[i] = i;",
+    "    }",
+    "    int find(int x) {",
+    "        if (parent[x] != x) parent[x] = find(parent[x]);",
+    "        return parent[x];",
+    "    }",
+    "    void unite(int x, int y) {",
+    "        x = find(x);",
+    "        y = find(y);",
+    "        if (x == y) return;",
+    "        if (rank[x] < rank[y]) swap(x, y);",
+    "        parent[y] = x;",
+    "        if (rank[x] == rank[y]) rank[x]++;",
+    "    }",
+    "};"
+  ],
+  "description": "Disjoint Set Union (Union-Find) with path compression and union by rank"
+}
+,
+	"iostream": {
+		"prefix": "iostream",
+		"body": [
+		  "#include <iostream>",
+		  "using namespace std;",
+		  "",
+		  "int main(){",
+		  "    $0",
+		  "",
+		  "return 0;",
+		  "}"
+		],
+		"description": "iostream"
+	  },
+	  "BinaryTree": {
+		"prefix": "Node",
+		"body": [
+		  "class Node{",
+		  "    public:",
+		  "",
+		  "    int data;",
+		  "    Node*left;",
+		  "    Node* right;",
+		  "",
+		  "    Node(int d){",
+		  "        this->data=d;",
+		  "        this->left=NULL;",
+		  "        this->right=NULL;",
+		  "    }",
+		  "};"
+		],
+		"description": "BinaryTree"
+	  },
+	  "printArray": {
+		"prefix": "array",
+		"body": [
+		  "void printArray(int arr[],int n){",
+		  "    for(int i=0;i<n;i++){",
+		  "        cout<<arr[i]<<\" \";",
+		  "    }",
+		  "    cout<<endl;",
+		  "}"
+		],
+		"description": "printArray"
+	  },
+	  "printVector": {
+		"prefix": "print",
+		"body": [
+		  
+		  "for(int i=0;i<v.size();i++){",
+		  "    cout<<v[i]<<\" \";",
+		  "}"
+		  
+		],
+		"description": "printVector"
+	  },
+	  "2d vector of pair": {
+		"prefix": "vvpi",
+		"body": [
+		  
+		  "vector<vector<pair<int,int>>>"
+		],
+		"description": "2d vector"
+	  }
+	  ,
+	  "sieve": {
+		"prefix": "sieve",
+		"body": [
+		  
+		  "vector<int> sieve(int n) {int*arr = new int[n + 1](); vector<int> vect; for (int i = 2; i <= n; i++)if (arr[i] == 0) {vect.push_back(i); for (int j = 2 * i; j <= n; j += i)arr[j] = 1;} return vect;}"
+		],
+		"description": "2d vector"
+	  },
+	  "LPS": {
+  "prefix": "lps",
+  "body": [
+    "vector<int> computeLPSArray(string& str) {",
+    "    int M = str.length();",
+    "    vector<int> lps(M);",
+    "    int len = 0;",
+    "    lps[0] = 0;",
+    "    int i = 1;",
+    "    while (i < M) {",
+    "        if (str[i] == str[len]) {",
+    "            len++;",
+    "            lps[i] = len;",
+    "            i++;",
+    "        }",
+    "        else {",
+    "            if (len != 0) {",
+    "                len = lps[len-1];",
+    "",
+    "            }",
+    "            else {",
+    "                lps[i] = 0;",
+    "                i++;",
+    "            }",
+    "        }",
+    "    }",
+    "    return lps;",
+    "}"
+  ],
+  "description": "Compute lps array"
+}
+}
